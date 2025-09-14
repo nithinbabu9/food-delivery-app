@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<div th:fragment="footer">
+    <hr/>
+    <footer class="site-footer">
+        <p>© <span th:text="${#dates.format(#dates.createNow(),'yyyy')}"></span> Food Delivery App</p>
+    </footer>
+</div>
+</body>
+</html>

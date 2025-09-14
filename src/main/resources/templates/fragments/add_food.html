@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Add Food Item</title>
+    <link rel="stylesheet" th:href="@{/style.css}" />
+</head>
+<body>
+<div th:replace="fragments/header :: header"></div>
+
+<div class="container">
+    <h2>Add Food</h2>
+    <form th:action="@{/admin/add}" th:object="${foodItem}" method="post" class="form">
+        <label>Name
+            <input type="text" th:field="*{name}" required />
+        </label>
+
+        <label>Description
+            <textarea th:field="*{description}"></textarea>
+        </label>
+
+        <label>Price
+            <input type="number" step="0.01" th:field="*{price}" required />
+        </label>
+
+        <button type="submit">Add Food</button>
+        <a th:href="@{/menu}">Cancel</a>
+    </form>
+</div>
+
+<div th:replace="fragments/footer :: footer"></div>
+</body>
+</html>

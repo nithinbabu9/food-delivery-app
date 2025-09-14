@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Menu</title>
+    <link rel="stylesheet" th:href="@{/style.css}" />
+</head>
+<body>
+<div th:replace="fragments/header :: header"></div>
+
+<div class="container">
+    <h2>Menu</h2>
+
+    <table class="menu-table">
+        <thead>
+        <tr><th></th><th>Food</th><th>Description</th><th>Price</th><th>Admin</th></tr>
+        </thead>
+        <tbody>
+        <tr th:each="f : ${foodItems}">
+            <td><input type="checkbox" name="foodItemIds" th:value="${f.id}" form="orderForm" /></td>
+            <td th:text="${f.name}">Food name</td>
+            <td th:text="${f.description}">Description</td>
+            <td th:text="${f.price}">0.00</td>
+            <td>
+                <a th:href="@{'/admin/edit/' + ${f.id}}">Edit</a> |
+                <a th:href="@{'/admin/delete/' + ${f.id}}"
+                   onclick="return confirm('Delete this item?');">Delete</a>
+            </td>
+        </tr>
+        </tbody>
+    </table>
+
+    <!-- Order form posts selected foodItemIds to /order -->
+    <form id="orderForm" th:action="@{/order}" method="post">
+        <button type="submit">Order Selected Items</button>
+    </form>
+
+    <p class="muted">Tip: select items and click "Order Selected Items".</p>
+</div>
+
+<div th:replace="fragments/footer :: footer"></div>
+</body>
+</html>

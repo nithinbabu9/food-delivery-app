@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Food Delivery Home</title>
+    <link rel="stylesheet" th:href="@{/style.css}" />
+</head>
+<body>
+<div th:replace="fragments/header :: header"></div>
+
+<div class="container">
+    <h1>Welcome to Food Delivery</h1>
+    <p>Order delicious food from our menu.</p>
+    <p><a class="btn" th:href="@{/menu}">Browse Menu</a></p>
+</div>
+
+<div th:replace="fragments/footer :: footer"></div>
+</body>
+</html>

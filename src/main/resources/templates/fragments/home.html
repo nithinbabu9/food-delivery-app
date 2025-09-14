@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Food Delivery Home</title>
+</head>
+<body>
+<h1>Welcome to Food Delivery!</h1>
+
+<h2>Restaurants</h2>
+<ul>
+    <li th:each="r : ${restaurants}" th:text="${r}"></li>
+</ul>
+
+<h2>Featured Meals</h2>
+<ul>
+    <li th:each="meal : ${featuredMeals}" th:text="${meal}"></li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Place Order</title>
+    <link rel="stylesheet" th:href="@{/style.css}" />
+</head>
+<body>
+<div th:replace="fragments/header :: header"></div>
+
+<div class="container">
+    <h2>Place Order</h2>
+
+    <form th:action="@{/order}" method="post">
+        <div th:each="f : ${foodItems}" class="order-row">
+            <label>
+                <input type="checkbox" name="foodItemIds" th:value="${f.id}" />
+                <strong th:text="${f.name}"></strong> — <span th:text="${f.description}"></span>
+                <span class="price">₹ <span th:text="${f.price}"></span></span>
+            </label>
+        </div>
+
+        <button type="submit">Place Order</button>
+    </form>
+</div>
+
+<div th:replace="fragments/footer :: footer"></div>
+</body>
+</html>

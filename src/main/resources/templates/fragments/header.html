@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" th:href="@{/style.css}" />
+</head>
+
+<body>
+<!-- header fragment -->
+<div th:fragment="header">
+    <header class="site-header">
+        <div class="nav">
+            <a th:href="@{/}">Home</a>
+            <a th:href="@{/menu}">Menu</a>
+            <a th:href="@{/order}">Order</a>
+            <a th:href="@{/auth/signup}">Sign up</a>
+            <a th:href="@{/auth/login}">Login</a>
+            <a th:href="@{/admin/add}">Admin</a>
+        </div>
+    </header>
+    <hr/>
+</div>
+</body>
+</html>

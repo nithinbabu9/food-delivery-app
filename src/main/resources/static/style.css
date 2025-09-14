@@ -1,0 +1,12 @@
+body { font-family: Arial, Helvetica, sans-serif; margin: 0; padding: 0; background:#fafafa; color:#222; }
+.site-header .nav { padding:12px; background:#1976d2; color:white; }
+.site-header .nav a { color:white; margin-right:12px; text-decoration:none; }
+.container { max-width:900px; margin:20px auto; padding:16px; background:white; border-radius:6px; box-shadow:0 1px 4px rgba(0,0,0,0.06); }
+.form label{ display:block; margin-bottom:10px; }
+.form input[type="text"], .form input[type="email"], .form input[type="password"], .form input[type="number"], .form textarea { width:100%; padding:8px; box-sizing:border-box; margin-top:4px; }
+button, .btn { background:#1976d2; color:white; padding:8px 12px; border:none; border-radius:4px; text-decoration:none; cursor:pointer; }
+.menu-table { width:100%; border-collapse:collapse; margin-bottom:12px; }
+.menu-table th, .menu-table td { text-align:left; padding:8px; border-bottom:1px solid #eee; }
+.error { color:#b00020; margin-bottom:12px; }
+.muted { color:#666; font-size:0.9em; }
+.price{ float:right; color:#333; }
